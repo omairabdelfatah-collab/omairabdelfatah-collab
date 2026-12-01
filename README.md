@@ -25,5 +25,5 @@ Coming soon! I'm currently working on documenting my robotics projects.
 
 ### 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn URL here
-- Email: Add your professional email here
+- LinkedIn: (https://linkedin.com/in/omayer-abdelfattah-6ba507339)
+- Email: omairabdelfatah@gmail.com
